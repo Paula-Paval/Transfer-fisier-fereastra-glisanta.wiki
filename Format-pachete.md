@@ -1,4 +1,5 @@
 Timpul de raspuns este masurat la nivel de fereastra.
+
 Pachet de confirmare:
 
 {
