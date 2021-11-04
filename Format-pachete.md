@@ -12,7 +12,7 @@ NR_PACHET:”…….”(8 biti),
 
 MESAJ:”…..”(1 bit) ,	//Acest mesaj indica daca pachetul primit este corupt 1 sau necorupt 0
 
-NEUTILIZATI:”……”(49 biti de 0)
+NEUTILIZATI:”……”(55 biti de 0)
 
 }
 
